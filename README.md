@@ -1,3 +1,4 @@
+<p align="center"><a href="https://synthtechlabs.github.io/"><img src="https://synthtechlabs.github.io/assets/img/logo-192.png" width="110" alt="SYNTH Tech Labs"></a></p>
 <h1 align="center">SYNTH.UNIVERSE</h1>
 <p align="center"><b>Build your own mobile infrastructure.</b><br>
 An open-source control center and a set of tools for Android and Termux. Local, no cloud, Apache-2.0.</p>
